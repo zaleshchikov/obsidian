@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "86cd955512c8b1e8",
+    "type": "split",
+    "children": [
+      {
+        "id": "84e68ff8ad944a21",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5a1acf2fe35ee000",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e392fe237de5c05d",
+    "type": "split",
+    "children": [
+      {
+        "id": "c89fd128184f86d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d4dc4a15d95fc8b6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "207bc79c959abbb6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "ad4529862962acd6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 419.5
+  },
+  "right": {
+    "id": "9c469f8f54d30ea9",
+    "type": "split",
+    "children": [
+      {
+        "id": "d32d1a8f5009e461",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3e436ba5996af1e3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Школа 2026/Подростки. Единство Церкви..md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для Подростки. Единство Церкви."
+            }
+          },
+          {
+            "id": "07487476e3f9d0fc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Школа 2026/Подростки. Единство Церкви..md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из Подростки. Единство Церкви."
+            }
+          },
+          {
+            "id": "70b2b5e83e2caca8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "ca7e4fafb0df5fa7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "26cdc474a26135ca",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Школа 2026/Подростки. Единство Церкви..md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Подростки. Единство Церкви."
+            }
+          },
+          {
+            "id": "98191dcdf20086d9",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "d4dc4a15d95fc8b6",
+  "lastOpenFiles": [
+    "Школа 2026/Последний день.md",
+    "Школа 2026/Подростки. Твердая пища..md",
+    "Школа 2026/Подростки. Единство Церкви..md",
+    "Школа 2026/Без названия.md",
+    "Без названия.md",
+    "Pasted image 20260729111251.png",
+    "Школа 2026/Подростки. Дары.md",
+    "Школа 2026/Дети. Ходить во свете.md",
+    "Школа 2026/Дети. Дух Святой.md",
+    "Добро пожаловать.md",
+    "Школа 2026"
+  ]
+}
