@@ -11,10 +11,14 @@
             "id": "5a1acf2fe35ee000",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
+              "type": "markdown",
+              "state": {
+                "file": "Проповеди/Грех.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Грех"
             }
           }
         ]
@@ -192,8 +196,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d4dc4a15d95fc8b6",
+  "active": "5a1acf2fe35ee000",
   "lastOpenFiles": [
+    "Проповеди/Грех.md",
+    "Проповеди",
     "Школа 2026/Последний день.md",
     "Школа 2026/Подростки. Твердая пища..md",
     "Школа 2026/Подростки. Единство Церкви..md",
